@@ -1743,6 +1743,8 @@ button, input, select { font-family: inherit; color: inherit; }
 .dot-sdi { background: var(--c-sdi); }
 .seg-control.seg-2x2 {
   display: grid;
+  grid-auto-flow: row;
+  grid-auto-columns: auto;
   grid-template-columns: 1fr 1fr;
   gap: 4px;
 }
